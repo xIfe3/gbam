@@ -45,14 +45,12 @@ export const FOOTER_GROUPS: NavGroup[] = [
       { href: "/features", label: "Features" },
       { href: "/how-it-works", label: "How it works" },
       { href: "/pricing", label: "Pricing" },
-      { href: "/use-cases", label: "Use cases" },
     ],
   },
   {
     title: "Company",
     links: [
       { href: "/about", label: "About" },
-      { href: "/mission", label: "Mission" },
       { href: "/security", label: "Security" },
       { href: "/blog", label: "Blog" },
       { href: "/changelog", label: "Changelog" },

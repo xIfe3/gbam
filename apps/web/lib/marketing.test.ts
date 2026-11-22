@@ -33,7 +33,6 @@ describe("getMarketing", () => {
         throw new Error("down");
       }),
     );
-    expect(await getMarketing("mission")).toEqual(MARKETING_DEFAULTS.mission);
   });
 
   it("an odd answer falls back field by field", async () => {

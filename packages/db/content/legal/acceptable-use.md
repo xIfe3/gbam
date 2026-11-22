@@ -10,7 +10,7 @@ sections:
   - id: purpose
     heading: Why this policy exists
     body: |
-      This policy keeps Gbam safe for sellers and customers. It applies to everyone who uses Gbam, which is run by **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**.
+      This policy keeps Gbam safe for sellers and customers. It applies to everyone who uses Gbam, which is run by **Zephra Studios**.
     short: These rules keep Gbam safe for everyone.
   - id: prohibited-goods
     heading: What you may not sell

@@ -40,6 +40,6 @@ sections:
   - id: other-rights
     heading: Other rights and complaints
     body: |
-      You also have rights to access, correct and move your data. See the [Privacy Policy](/legal/privacy). If you are not happy, you can complain to the Nigeria Data Protection Commission (NDPC). Gbam is run by **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**.
+      You also have rights to access, correct and move your data. See the [Privacy Policy](/legal/privacy). If you are not happy, you can complain to the Nigeria Data Protection Commission (NDPC). Gbam is run by **Zephra Studios**.
     short: You can also ask to see or fix your data, or complain to the NDPC.
 ---

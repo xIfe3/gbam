@@ -12,7 +12,7 @@ sections:
     body: |
       When you order from a Gbam shop, the sale is with the seller. If you want a refund, ask the seller. Each seller decides their own return and refund terms and should state them in their shop or on WhatsApp.
 
-      Gbam is operated by **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**. We are not the seller and we cannot decide a seller's refund.
+      Gbam is operated by **Zephra Studios**. We are not the seller and we cannot decide a seller's refund.
     short: Ask the seller. They decide and pay refunds.
   - id: no-automatic-refunds
     heading: Gbam does not process refunds automatically

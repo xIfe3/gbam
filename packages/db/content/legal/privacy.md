@@ -10,7 +10,7 @@ sections:
   - id: who-we-are
     heading: Who we are
     body: |
-      **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**, runs Gbam and is the controller of the personal data described here. Contact: privacy@gbam.app.
+      **Zephra Studios** runs Gbam and is the controller of the personal data described here. Contact: privacy@gbam.app.
 
       This policy follows the Nigeria Data Protection Act 2023 (NDPA).
     short: Zephra Studios runs Gbam. Write to privacy@gbam.app about your data.

@@ -10,7 +10,7 @@ sections:
   - id: what-cookies-are
     heading: What cookies are
     body: |
-      A cookie is a small text file a website saves in your browser so it can remember something between pages. This policy is part of our [Privacy Policy](/legal/privacy). Gbam is run by **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**.
+      A cookie is a small text file a website saves in your browser so it can remember something between pages. This policy is part of our [Privacy Policy](/legal/privacy). Gbam is run by **Zephra Studios**.
     short: Cookies are small files your browser keeps for a site.
   - id: the-cookie
     heading: The cookies we use

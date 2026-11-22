@@ -10,8 +10,6 @@ export const MARKETING_PAGES = [
   "features",
   "about",
   "how-it-works",
-  "use-cases",
-  "mission",
   "security",
 ] as const;
 export type MarketingPage = (typeof MARKETING_PAGES)[number];
@@ -21,8 +19,6 @@ export const MARKETING_PAGE_LABELS: Record<MarketingPage, string> = {
   features: "Features",
   about: "About",
   "how-it-works": "How it works",
-  "use-cases": "Use cases",
-  mission: "Mission",
   security: "Security",
 };
 
@@ -75,8 +71,6 @@ export const MARKETING_SCHEMAS = {
   features: featuresSchema,
   about: headerPageSchema,
   "how-it-works": headerPageSchema,
-  "use-cases": headerPageSchema,
-  mission: headerPageSchema,
   security: headerPageSchema,
 } as const;
 
@@ -176,28 +170,6 @@ export const MARKETING_DEFAULTS: { [P in MarketingPage]: MarketingFields<P> } = 
       lead: "Here is what happens on your side and on your customer's side.",
       photoSrc: "/images/pages/how-it-works.webp",
       photoAlt: "A delighted customer looking at her phone",
-      ctaLabel: "",
-    },
-  },
-  "use-cases": {
-    seoDescription: "How food sellers, fashion sellers, beauty sellers and more can use Gbam.",
-    header: {
-      eyebrow: "Use cases",
-      title: "Made for every kind of seller",
-      lead: "If your customers already message you on WhatsApp to order, Gbam can take over the payment chasing.",
-      photoSrc: "/images/pages/use-cases.webp",
-      photoAlt: "A smiling tailor at work among bales of fabric",
-      ctaLabel: "",
-    },
-  },
-  mission: {
-    seoDescription: "Our mission: make selling on WhatsApp simple, paid and organised.",
-    header: {
-      eyebrow: "Mission",
-      title: "No more chasing payments in the DMs",
-      lead: "Our mission is to make selling on WhatsApp simple, paid and organised.",
-      photoSrc: "/images/pages/mission.webp",
-      photoAlt: "A relaxed woman smiling over a cup of tea",
       ctaLabel: "",
     },
   },

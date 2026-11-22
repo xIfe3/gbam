@@ -32,6 +32,12 @@ const SECURITY_HEADERS = [
 const nextConfig: NextConfig = {
   // Don't send "X-Powered-By: Next.js": it only helps someone looking for a known bug.
   poweredByHeader: false,
+  async redirects() {
+    return [
+      { source: "/mission", destination: "/about", permanent: true },
+      { source: "/use-cases", destination: "/features", permanent: true },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: SECURITY_HEADERS }];
   },

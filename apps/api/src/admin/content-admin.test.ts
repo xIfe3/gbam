@@ -257,22 +257,22 @@ describe("Admin content API (integration)", () => {
     expect(body.url).toMatch(/^https:\/\/photos\.test\/content\/.+\.webp$/);
     expect(stored).toHaveLength(1);
   });
-  /** The mission page's headline as the public sees it. */
-  async function missionTitle(): Promise<string> {
-    const fields = (await publicContent.marketing("mission")) as MarketingFields<"mission">;
+  /** The about page's headline as the public sees it. */
+  async function aboutTitle(): Promise<string> {
+    const fields = (await publicContent.marketing("about")) as MarketingFields<"about">;
     return fields.header.title;
   }
 
   it("marketing pages: defaults until published, then the published fields", async () => {
     // A test of its own page's row: remove any leftover so it starts from the defaults.
     await db.delete(contentEntries).where(eq(contentEntries.type, "marketing_page"));
-    const before = await publicContent.marketing("mission");
-    expect(before).toEqual(MARKETING_DEFAULTS.mission);
+    const before = await publicContent.marketing("about");
+    expect(before).toEqual(MARKETING_DEFAULTS.about);
 
     const opened = await callAdmin(
       baseUrl,
       "POST",
-      "/admin/content/marketing/mission",
+      "/admin/content/marketing/about",
       editor.token,
     );
     expect(opened.status).toBe(200);
@@ -282,21 +282,21 @@ describe("Admin content API (integration)", () => {
     const again = await callAdmin(
       baseUrl,
       "POST",
-      "/admin/content/marketing/mission",
+      "/admin/content/marketing/about",
       editor.token,
     );
     expect((again.json as { id: string }).id).toBe(id);
 
-    const header = { ...MARKETING_DEFAULTS.mission.header, title: "Selling made calm" };
+    const header = { ...MARKETING_DEFAULTS.about.header, title: "Selling made calm" };
     const save = await callAdmin(baseUrl, "PATCH", `/admin/content/${id}/draft`, editor.token, {
-      ...fields("Mission", ""),
-      data: { ...MARKETING_DEFAULTS.mission, header },
+      ...fields("About", ""),
+      data: { ...MARKETING_DEFAULTS.about, header },
     });
     expect(save.status).toBe(200);
     // Not live until published.
-    expect(await missionTitle()).toBe(MARKETING_DEFAULTS.mission.header.title);
+    expect(await aboutTitle()).toBe(MARKETING_DEFAULTS.about.header.title);
     await callAdmin(baseUrl, "POST", `/admin/content/${id}/publish`, publisher.token, {});
-    expect(await missionTitle()).toBe("Selling made calm");
+    expect(await aboutTitle()).toBe("Selling made calm");
     await db.delete(contentEntries).where(eq(contentEntries.id, id));
   });
 

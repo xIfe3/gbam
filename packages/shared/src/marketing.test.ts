@@ -34,9 +34,9 @@ describe("marketing page fields", () => {
   });
 
   it("a photo is one of ours or an https address", () => {
-    const header = { ...MARKETING_DEFAULTS.mission.header, photoSrc: "javascript:alert(1)" };
-    expect(resolveMarketing("mission", { header }).header.photoSrc).toBe(
-      MARKETING_DEFAULTS.mission.header.photoSrc,
+    const header = { ...MARKETING_DEFAULTS.about.header, photoSrc: "javascript:alert(1)" };
+    expect(resolveMarketing("about", { header }).header.photoSrc).toBe(
+      MARKETING_DEFAULTS.about.header.photoSrc,
     );
   });
 });

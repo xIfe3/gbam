@@ -22,6 +22,8 @@ describe("marketing pages read their editable fields", () => {
     render(await FeaturesPage());
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("All you need to sell");
     expect(screen.getByText("Delivery zones")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Made for the way you sell" })).toBeInTheDocument();
+    expect(screen.getByText("Food & drinks")).toBeInTheDocument();
     expect(screen.queryByText("One link for your whole shop")).toBeNull();
     expect(getMarketing).toHaveBeenCalledWith("features");
   });

@@ -29,21 +29,29 @@ export default async function AboutPage() {
       <div className="mx-auto max-w-5xl px-4">
         <BentoGrid>
           <BentoTile
-            eyebrow="The idea"
-            title="Keep selling where your customers are"
+            eyebrow="Our mission"
+            title="No more chasing payments in the DMs"
             tint="brand"
             span={2}
           >
-            WhatsApp is where your customers already talk to you. Gbam keeps that, and adds a shop
-            link, Paystack payments and automatic updates so you stop copying account numbers and
-            checking transfers by hand.
+            A customer messages, you send an account number, they send a screenshot, you check your
+            bank app, and then you update them by hand. Our mission is to make selling on WhatsApp
+            simple, paid and organised.
+          </BentoTile>
+          <BentoTile eyebrow="What Gbam changes" title="One link, paid before you pack">
+            Customers order from your shop link and pay through Paystack. You see paid orders in one
+            dashboard, and WhatsApp updates go out automatically.
           </BentoTile>
           <BentoTile eyebrow="Zephra Studios" title="Built by Zephra Studios">
-            Gbam is made by Zephra Studios (registration pending), a small software studio.
+            Gbam is made by Zephra Studios, a small software studio.
           </BentoTile>
           <BentoTile eyebrow="The team" title="A small team" tint="coral">
             We are a small team and we are still early. If something does not work for your shop,
             tell us at hello@gbam.app and we will listen.
+          </BentoTile>
+          <BentoTile eyebrow="Where we are going" title="Step by step" span={2}>
+            We are building in the open and adding things sellers ask for. Follow our changelog to
+            see what is new.
           </BentoTile>
         </BentoGrid>
       </div>

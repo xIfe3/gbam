@@ -10,10 +10,10 @@ sections:
   - id: who-we-are
     heading: Who we are
     body: |
-      Gbam is operated by **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**. In these terms, "Gbam", "we" and "us" mean Zephra Studios.
+      Gbam is operated by **Zephra Studios**. In these terms, "Gbam", "we" and "us" mean Zephra Studios.
 
       Gbam lets sellers in Nigeria take orders through a shop page, request payment, and keep customers updated on WhatsApp.
-    short: Gbam is run by Zephra Studios, which is still being registered.
+    short: Gbam is operated by Zephra Studios.
   - id: using-gbam
     heading: Using Gbam
     body: |

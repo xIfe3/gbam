@@ -10,7 +10,7 @@ sections:
   - id: parties
     heading: This agreement
     body: |
-      This agreement is between you (the seller) and **Zephra Studios (registration pending)**, RC number **[RC number]**, of **[Registered address]**. It applies together with the [Terms of Service](/legal/terms) and the [Acceptable Use Policy](/legal/acceptable-use).
+      This agreement is between you (the seller) and **Zephra Studios**. It applies together with the [Terms of Service](/legal/terms) and the [Acceptable Use Policy](/legal/acceptable-use).
     short: This is the extra set of rules for people who sell on Gbam.
   - id: your-shop
     heading: Your shop and listings
